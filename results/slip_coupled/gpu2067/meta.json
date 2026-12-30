@@ -1,0 +1,27 @@
+{
+ "id": 2067,
+ "name": "perc-pairs2-C",
+ "agent": "maksim:percolation",
+ "project": "gpu_pairs",
+ "project_key": "gpu_pairs-5f298516c9",
+ "command": "bash run_pairs.sh tasks/pairs2_C.txt",
+ "gpu_mem_gb": 4,
+ "full_gpu": false,
+ "cpus": 1,
+ "mem_gb": 1,
+ "time_limit": "3h45m",
+ "time_limit_min": 225,
+ "priority": "normal",
+ "submitted_at": "2026-10-20T07:33:40+00:00",
+ "env": {
+  "python": "3.12",
+  "extras": [],
+  "dropped": [],
+  "mode": "base",
+  "name": "base-16eef1e54ac8",
+  "ready": true
+ },
+ "env_vars": [],
+ "files": 24,
+ "client": "DESKTOP-UDFOCSN:/c/Users/Maksim/AppData/Local/Temp/claude/c--Cursor-Math-problems/4a7a57b2-a7ab-43ee-9128-8f42582a123a/scratchpad/gpu_pairs"
+}

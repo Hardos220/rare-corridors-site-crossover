@@ -1,0 +1,5 @@
+[gpuq] 2026-10-20T07:03:36+00:00 job 2058 (perc-pair-test) started | gpu mem 4 GB | cpus 1 | env base-16eef1e54ac8
+[gpuq] 2026-10-20T07:03:36+00:00 GPU ok
+[1/1] test_h1_bond_26x20 240s (attempt 1)
+batch done: 1 tasks
+[gpuq] 2026-10-20T07:07:41+00:00 job 2058 finished, exit code 0

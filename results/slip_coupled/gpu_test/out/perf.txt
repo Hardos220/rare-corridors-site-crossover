@@ -1,0 +1,1 @@
+PERF /srv/gpuq/jobs/2058/out/test_h1_bond_26x20 mode=bond Lx=26 Ly=20 N=5200 threads=36480 pair_samples=34838400 wall=240.76 per_s=1.447e+05

@@ -1,0 +1,2 @@
+# All large raw follow-up results use Git LFS.
+results/followup_a100/** filter=lfs diff=lfs merge=lfs -text

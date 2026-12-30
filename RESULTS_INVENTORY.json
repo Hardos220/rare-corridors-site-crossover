@@ -1,0 +1,59 @@
+{
+  "tree": "results/followup_a100",
+  "files": 2779,
+  "bytes": 46019752297,
+  "omitted_suffixes": [
+    ".pkl"
+  ],
+  "omitted_reason": "generated compiler caches",
+  "files_by_suffix": {
+    ".zip": {
+      "files": 32,
+      "bytes": 31327731401
+    },
+    ".sweep": {
+      "files": 11,
+      "bytes": 7364927942
+    },
+    ".json": {
+      "files": 1648,
+      "bytes": 4686243761
+    },
+    ".bin": {
+      "files": 2,
+      "bytes": 2472842720
+    },
+    ".tar": {
+      "files": 27,
+      "bytes": 92088320
+    },
+    ".txt": {
+      "files": 151,
+      "bytes": 49481786
+    },
+    ".tgz": {
+      "files": 690,
+      "bytes": 26255753
+    },
+    ".csv": {
+      "files": 8,
+      "bytes": 80698
+    },
+    ".sh": {
+      "files": 54,
+      "bytes": 58373
+    },
+    ".py": {
+      "files": 1,
+      "bytes": 25252
+    },
+    ".cpp": {
+      "files": 1,
+      "bytes": 12807
+    },
+    "<none>": {
+      "files": 154,
+      "bytes": 3484
+    }
+  }
+}

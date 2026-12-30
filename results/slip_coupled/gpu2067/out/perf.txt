@@ -1,0 +1,7 @@
+PERF /srv/gpuq/jobs/2067/out/03__3__eu_4f_4k_4s_1__site__24x12__gC0 mode=site Lx=24 Ly=12 N=2016 threads=56576 pair_samples=73661952 wall=1251.32 per_s=5.887e+04
+PERF /srv/gpuq/jobs/2067/out/03__3__eu_4f_4k_4s_1__site__24x12__gC1 mode=site Lx=24 Ly=12 N=2016 threads=56576 pair_samples=83789056 wall=1251.28 per_s=6.696e+04
+PERF /srv/gpuq/jobs/2067/out/03__3__eu_4f_4k_4s_1__site__48x26__gC0 mode=site Lx=48 Ly=26 N=8736 threads=13056 pair_samples=17207808 wall=1351.63 per_s=1.273e+04
+PERF /srv/gpuq/jobs/2067/out/03__3__eu_4f_4k_4s_1__site__48x26__gC1 mode=site Lx=48 Ly=26 N=8736 threads=13056 pair_samples=31491072 wall=1350.27 per_s=2.332e+04
+PERF /srv/gpuq/jobs/2067/out/03__3__eu_4f_4k_4u_2__site__24x10__gC0 mode=site Lx=24 Ly=10 N=2160 threads=52736 pair_samples=508744192 wall=1250.12 per_s=4.07e+05
+PERF /srv/gpuq/jobs/2067/out/03__3__eu_4f_4k_4u_2__site__24x10__gC1 mode=site Lx=24 Ly=10 N=2160 threads=52736 pair_samples=667637760 wall=1250.07 per_s=5.341e+05
+PERF /srv/gpuq/jobs/2067/out/03__3__eu_4f_4k_4u_2__site__48x20__gC0 mode=site Lx=48 Ly=20 N=8640 threads=13184 pair_samples=116151040 wall=1350.03 per_s=8.604e+04

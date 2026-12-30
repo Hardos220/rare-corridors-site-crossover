@@ -1,0 +1,2 @@
+PERF /srv/gpuq/jobs/2086/out/04__3_211__eu_4f_4k_4u2_2__bond__24x8__gA2 mode=bond Lx=24 Ly=8 N=4992 threads=38016 pair_samples=47291904 wall=2000.22 per_s=2.364e+04
+PERF /srv/gpuq/jobs/2086/out/04__3_211__eu_4f_4k_4u2_2__bond__24x8__gA3 mode=bond Lx=24 Ly=8 N=4992 threads=38016 pair_samples=56909952 wall=2000.17 per_s=2.845e+04

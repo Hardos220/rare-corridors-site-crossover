@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.compile.pkl
+formalization/**/.lake/
+*.exe
+*.obj
+*.o

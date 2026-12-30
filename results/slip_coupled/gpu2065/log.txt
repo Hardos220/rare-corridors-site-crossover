@@ -1,0 +1,8 @@
+[gpuq] 2026-10-20T07:33:31+00:00 job 2065 (perc-pairs2-A) started | gpu mem 4 GB | cpus 1 | env base-16eef1e54ac8
+[gpuq] 2026-10-20T07:33:31+00:00 GPU ok
+[1/8] 04__3_211__eu_4f_4k_4u2_2__bond__24x8__gA0 2000s (attempt 1)
+[2/8] 04__3_211__eu_4f_4k_4u2_2__bond__24x8__gA1 2000s (attempt 1)
+FAILED 04__3_211__eu_4f_4k_4u2_2__bond__24x8__gA1 attempt 1
+[2/8] 04__3_211__eu_4f_4k_4u2_2__bond__24x8__gA1 2000s (attempt 2)
+[3/8] 04__3_211__eu_4f_4k_4u2_2__bond__24x8__gA2 2000s (attempt 1)
+slurmstepd-vm-187: error: *** JOB 2065 ON vm-187 CANCELLED AT 2026-10-20T09:10:37 ***

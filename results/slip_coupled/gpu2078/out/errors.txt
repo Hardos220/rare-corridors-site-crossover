@@ -1,0 +1,1 @@
+CUDA an illegal memory access was encountered at nz_pair_gpu.cu:323
